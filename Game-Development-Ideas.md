@@ -6,6 +6,10 @@ It hasn't been decided yet if the game will simply be a little frog that has to 
 
 Another possibility is to create a puzzle game where Juliette Frog would need to accomplish a set of challenges to reach the end of the level and unlock the next one.
 
+## Ultimate goal
+
+My ultimate goal with this game would be to have a Female Hero that gets the power of transforming into a frog and would go on an adventure.
+ 
 ## Top-Down approach
 
 Since the project is inspired by the content of the book [Developing Games With Ruby](https://leanpub.com/developing-games-with-ruby/read), the game will use a top-down approach.
